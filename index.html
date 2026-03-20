@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Library</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LOGO -->
+<h1 class="logo">📘 <span>Book Library</span></h1>
+
+<!-- AUTH SECTION -->
+<div class="auth-card">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+
+  <div class="auth-buttons">
+    <button class="auth-btn signup" onclick="signup()">Sign Up</button>
+    <button class="auth-btn login" onclick="login()">Login</button>
+    <button class="auth-btn logout" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div class="container">
+
+  <!-- FORM -->
+  <div class="form">
+    <input type="text" id="title" placeholder="Book Title">
+    <input type="text" id="author" placeholder="Author">
+    <input type="text" id="category" placeholder="Category">
+    <input type="file" id="image">
+    <button id="submitBtn" onclick="handleSubmit()">Add Book</button>
+  </div>
+
+  <!-- SEARCH -->
+  <input type="text" id="search" placeholder="Search books..." onkeyup="searchBooks()">
+
+  <!-- BOOK LIST -->
+  <div id="book-list"></div>
+
+</div>
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeImage()">&times;</span>
+  <img class="modal-content" id="modalImg">
+</div>
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
